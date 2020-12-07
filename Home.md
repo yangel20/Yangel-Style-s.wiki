@@ -18,7 +18,7 @@ photo's\
 -2 will do something\
 -3 will do something
 
-special button will make half of the content on my page disappear and say did you snap your fingers\
+special button will make half of the content on my page disappear and say did you snap your fingers
 
 <a href="https://imgur.com/JlU27VR"><img src="https://i.imgur.com/JlU27VR.png" title="source: imgur.com" /></a>
 
