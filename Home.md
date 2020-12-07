@@ -10,10 +10,7 @@ button's\
 -6 will do something\
 -7 will do something\
 -8 will do something\
--9 will do something\
--10 will do something\
--11 will do something\
--12 will do something
+
 
 
 photo's\
