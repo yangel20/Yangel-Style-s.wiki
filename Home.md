@@ -37,7 +37,10 @@ Yangel's styles is interactive site that uses CSS and Javascript for animation. 
  * JavaScript
 
 ***
-![Yangel's styles screen shot](https://imgur.com/EeyZq0W)
+![Yangel's styles screen shot](<blockquote class="imgur-embed-pub" lang="en" data-id="a/kDBSsYJ"  ><a href="//imgur.com/a/kDBSsYJ">yangel&#39;s styles</a></blockquote><script async src="//s.imgur.com/min/embed.js" charset="utf-8"></script>)
+
+
+![Yangel's styles screen shot](https://imgur.com/a/kDBSsYJ)
 
 
 
