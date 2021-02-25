@@ -1,27 +1,43 @@
-Yangel's Style is a page where user will be able will be able to interact 
-with buttons and image's
+# Yangel's styles
 
-button's\
--1 will do something\
--2 will do something\
--3 will do something\
--4 will do something\
--5 will do something\
--6 will do something\
--7 will do something\
--8 will do something\
+## Overview
+Yangel's styles is interactive site that uses CSS and Javascript for animation. this site is intended to show off my comprehension of the relationship between CSS and Javascript. check out the site [Here](https://yangel20.github.io/Yangel-Style-s/).
 
+## MVP
+* Text Animation
+  * Description title type words to show that the title is a description and a animation.
+  * that actual description load words 1 word at a time to imitate someone typing.
 
+***
 
-photo's\
--1 will do something\
--2 will do something\
--3 will do something
+* Slide Animation
+  * Slide Animation title slide from left to right when hovering over words
+  * button/text changes color from left to right
+  * button/text changes color from right to left
+  * button/text changes color from bottom to top
+  * button/text changes color from top to bottom
 
-special button will make half of the content on my page disappear and say did you snap your fingers
+***
 
-<a href="https://imgur.com/JlU27VR"><img src="https://i.imgur.com/JlU27VR.png" title="source: imgur.com" /></a>
+* Image Animation
+  * Image Animation title changes colors when hovering over words
+  * first image change inverts
+  * second image change saturation
+  * third image change scale up in size
 
+***
+
+* nav bar
+  * title shakes
+  * icon scale up in size
+
+***
+## technology
+ * CSS
+ * JavaScript
+
+***
+![Yangel's styles screen shot](https://imgur.com/EeyZq0W)
 
 
 
